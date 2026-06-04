@@ -1,0 +1,7 @@
+bank,level_1,complaint_count,avg_daily_return
+Bank of America,complaint_count,1.0,0.06714840182914886
+Bank of America,avg_daily_return,0.06714840182914886,1.0
+JPMorgan Chase,complaint_count,1.0,0.08955379745843563
+JPMorgan Chase,avg_daily_return,0.08955379745843563,1.0
+Wells Fargo,complaint_count,1.0,0.3830895275508084
+Wells Fargo,avg_daily_return,0.3830895275508084,1.0

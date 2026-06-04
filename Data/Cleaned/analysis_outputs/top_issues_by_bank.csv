@@ -1,0 +1,31 @@
+bank,issue,complaint_count
+Bank of America,Managing an account,16202
+Bank of America,Incorrect information on your report,7494
+Bank of America,Problem with a purchase shown on your statement,5466
+Bank of America,Improper use of your report,4635
+Bank of America,Closing an account,3727
+Bank of America,Problem with a lender or other company charging your account,3244
+Bank of America,Opening an account,3228
+Bank of America,Fraud or scam,2914
+Bank of America,Getting a credit card,2526
+Bank of America,"Other features, terms, or problems",2130
+JPMorgan Chase,Incorrect information on your report,54778
+JPMorgan Chase,Managing an account,36361
+JPMorgan Chase,Improper use of your report,30100
+JPMorgan Chase,Attempts to collect debt not owed,21230
+JPMorgan Chase,Problem with a company's investigation into an existing problem,16942
+JPMorgan Chase,Problem with a purchase shown on your statement,11141
+JPMorgan Chase,Problem with a credit reporting company's investigation into an existing problem,9609
+JPMorgan Chase,Written notification about debt,9088
+JPMorgan Chase,Problem with a lender or other company charging your account,8457
+JPMorgan Chase,Took or threatened to take negative or legal action,7969
+Wells Fargo,Improper use of your report,88025
+Wells Fargo,Incorrect information on your report,73826
+Wells Fargo,Problem with a credit reporting company's investigation into an existing problem,54555
+Wells Fargo,Managing an account,5790
+Wells Fargo,Attempts to collect debt not owed,5616
+Wells Fargo,Problem with a purchase shown on your statement,3081
+Wells Fargo,Trouble during payment process,2183
+Wells Fargo,Written notification about debt,1772
+Wells Fargo,Problem with a lender or other company charging your account,1589
+Wells Fargo,Closing an account,1471

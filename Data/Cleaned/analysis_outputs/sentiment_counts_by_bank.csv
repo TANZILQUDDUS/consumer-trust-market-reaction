@@ -1,0 +1,10 @@
+bank,sentiment_label,count
+Bank of America,negative,2891
+Bank of America,neutral,175
+Bank of America,positive,1934
+JPMorgan Chase,negative,2914
+JPMorgan Chase,neutral,135
+JPMorgan Chase,positive,1951
+Wells Fargo,negative,2408
+Wells Fargo,neutral,224
+Wells Fargo,positive,2368

@@ -1,0 +1,30 @@
+bank,product,complaint_count
+Bank of America,Checking or savings account,28053
+Bank of America,Credit card or prepaid card,9652
+Bank of America,Credit card,9380
+Bank of America,Credit reporting or other personal consumer reports,8941
+Bank of America,"Money transfer, virtual currency, or money service",5462
+Bank of America,"Credit reporting, credit repair services, or other personal consumer reports",5237
+Bank of America,Debt collection,3759
+Bank of America,Mortgage,3629
+Bank of America,Prepaid card,1206
+Bank of America,Vehicle loan or lease,1003
+JPMorgan Chase,Credit reporting or other personal consumer reports,76883
+JPMorgan Chase,Checking or savings account,62851
+JPMorgan Chase,Debt collection,48437
+JPMorgan Chase,"Credit reporting, credit repair services, or other personal consumer reports",33648
+JPMorgan Chase,Credit card,21700
+JPMorgan Chase,Mortgage,14937
+JPMorgan Chase,"Money transfer, virtual currency, or money service",13451
+JPMorgan Chase,Credit card or prepaid card,11879
+JPMorgan Chase,Vehicle loan or lease,6177
+JPMorgan Chase,Student loan,1579
+Wells Fargo,"Credit reporting, credit repair services, or other personal consumer reports",216672
+Wells Fargo,Credit card or prepaid card,10787
+Wells Fargo,Checking or savings account,10514
+Wells Fargo,Debt collection,10483
+Wells Fargo,Mortgage,4381
+Wells Fargo,Vehicle loan or lease,2495
+Wells Fargo,"Money transfer, virtual currency, or money service",1848
+Wells Fargo,"Payday loan, title loan, or personal loan",1027
+Wells Fargo,Student loan,793

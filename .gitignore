@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large raw data files
+data/raw/
+Data/raw/
+Data/Raw/
+data/Raw/
+
+# Large cleaned files
+data/cleaned/combined_complaints.csv
+Data/cleaned/combined_complaints.csv
+Data/Cleaned/combined_complaints.csv
+
+data/cleaned/sentiment_sample.csv
+Data/cleaned/sentiment_sample.csv
+Data/Cleaned/sentiment_sample.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
